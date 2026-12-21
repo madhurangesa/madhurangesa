@@ -75,6 +75,7 @@
     .btn-primary:hover { background: var(--teal-light); }
     .btn-outline { border: 1px solid var(--border); color: var(--ink-mid); }
     .btn-outline:hover { border-color: var(--teal); color: var(--teal); }
+    .btn-soon, .btn-soon:hover { border-style: dashed; border-color: var(--border); color: var(--ink-mid); opacity: 0.6; cursor: default; }
 
     /* photo */
     .hero-photo { position: relative; margin-top: 1rem; }
@@ -245,9 +246,12 @@
 
         <div class="hero-links">
           <!-- CV button — links to assets/cv.pdf -->
+          <!-- When cv.pdf is uploaded to assets/, delete the "coming soon" span and un-comment this link:
           <a class="btn btn-primary" href="assets/cv.pdf" target="_blank" rel="noopener noreferrer">
             ↓ Curriculum Vitae
           </a>
+          -->
+          <span class="btn btn-outline btn-soon" aria-disabled="true">CV coming soon</span>
           <!-- ✏️ EDIT: Replace with your LinkedIn URL -->
           <a class="btn btn-outline" href="https://www.linkedin.com/in/madhurangesa" target="_blank" rel="noopener noreferrer">
             LinkedIn
