@@ -284,8 +284,8 @@
     </header>
 
     <div class="tabs">
-      <button class="tab-btn active" onclick="showTab('pp', this)">Pride &amp; Prejudice Editions</button>
-      <button class="tab-btn" onclick="showTab('faves', this)">2026 Favourites</button>
+      <button class="tab-btn active" data-tab="pp">Pride &amp; Prejudice Editions</button>
+      <button class="tab-btn" data-tab="faves">2026 Favourites</button>
     </div>
 
 
@@ -298,12 +298,11 @@
   <div class="collection-story">
     <p>My mother introduced me to Jane Austen when I was young. It was a combination of Austen's classics that first led me through the doors of literature, a foundational love for reading I am still grateful for, one that has shaped the way I read and the way I write.</p>
     <p>What began as a silly idea, what if I bought one edition at every bookstore I visited on my travels, turned into a collection. It has since acquired co-conspirators, people who find me a new edition on their own travels and bring it back. This little movement means I always chart a course for a bookstore in every new city or country, which has its own way of opening doors, to neighbourhoods, to conversations, to an ever-growing pile of books waiting to be read.</p>
-    <p>English lacks a word for this particular affliction. The Japanese, more sensibly, do not — they call it <em>tsundoku</em> (積ん読), the gentle art of letting books pile up unread. Check out some of my <a href="#" onclick="event.preventDefault(); switchToFaves();">favourites that made it out of the TBR</a>.</p>
+    <p>English lacks a word for this particular affliction. The Japanese, more sensibly, do not — they call it <em>tsundoku</em> (積ん読), the gentle art of letting books pile up unread. Check out some of my <a href="#" data-tab-link="faves">favourites that made it out of the TBR</a>.</p>
   </div>
   <div class="featured-edition">
     <div class="featured-cover">
-      <img src="covers/bantam-classics.jpg" alt="Bantam Classics — the first"
-           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+      <img src="covers/bantam-classics.jpg" alt="Bantam Classics — the first"/>
       <div class="cover-ph">
         <div class="ph-title">Pride &amp; Prejudice</div>
         <div class="ph-rule"></div>
@@ -340,8 +339,7 @@
         <!-- ── BOOK 1: Signet Classics ── -->
         <div class="book">
           <div class="cover-wrap">
-            <img src="covers/signet-classics.jpg" alt="Signet Classics"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <img src="covers/signet-classics.jpg" alt="Signet Classics"/>
             <div class="cover-ph">
               <div class="ph-title">Pride &amp; Prejudice</div>
               <div class="ph-rule"></div>
@@ -358,8 +356,7 @@
         <!-- ── BOOK 2 ── -->
         <div class="book">
           <div class="cover-wrap">
-            <img src="covers/puffin-in-bloom.jpg" alt="Puffin in Bloom Editon"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <img src="covers/puffin-in-bloom.jpg" alt="Puffin in Bloom Editon"/>
             <div class="cover-ph">
               <div class="ph-title">Pride &amp; Prejudice</div>
               <div class="ph-rule"></div>
@@ -377,8 +374,7 @@
         <!-- ── BOOK 3 ── -->
         <div class="book">
           <div class="cover-wrap">
-            <img src="covers/puffin-classics.jpg" alt="Puffin Classics Edition"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <img src="covers/puffin-classics.jpg" alt="Puffin Classics Edition"/>
             <div class="cover-ph">
               <div class="ph-title">Pride &amp; Prejudice</div>
               <div class="ph-rule"></div>
@@ -396,8 +392,7 @@
         <!-- ── BOOK 4 ── -->
         <div class="book">
           <div class="cover-wrap">
-            <img src="covers/chartwell-classics.jpg" alt="Chartwell Classics Edition"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <img src="covers/chartwell-classics.jpg" alt="Chartwell Classics Edition"/>
             <div class="cover-ph">
               <div class="ph-title">Pride &amp; Prejudice</div>
               <div class="ph-rule"></div>
@@ -415,8 +410,7 @@
         <!-- ── BOOK 5 ── -->
         <div class="book">
           <div class="cover-wrap">
-            <img src="covers/nerdy-ink.jpg" alt="Nerdy Ink Edition"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <img src="covers/nerdy-ink.jpg" alt="Nerdy Ink Edition"/>
             <div class="cover-ph">
               <div class="ph-title">Pride &amp; Prejudice</div>
               <div class="ph-rule"></div>
@@ -434,8 +428,7 @@
 <!-- ── BOOK 6 ── -->
         <div class="book">
           <div class="cover-wrap">
-            <img src="covers/vintage-classics.jpg" alt="Vintage Classics Edition"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <img src="covers/vintage-classics.jpg" alt="Vintage Classics Edition"/>
             <div class="cover-ph">
               <div class="ph-title">Pride &amp; Prejudice</div>
               <div class="ph-rule"></div>
@@ -453,8 +446,7 @@
 <!-- ── BOOK 7 ── -->
         <div class="book">
           <div class="cover-wrap">
-            <img src="covers/modern-library.jpg" alt="Modern Library Classics Edition"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <img src="covers/modern-library.jpg" alt="Modern Library Classics Edition"/>
             <div class="cover-ph">
               <div class="ph-title">Pride &amp; Prejudice</div>
               <div class="ph-rule"></div>
@@ -472,8 +464,7 @@
 <!-- ── BOOK 8: Orgullo y Prejuicio ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/orgullo-y-prejuicio.jpg" alt="Orgullo y Prejuicio"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/orgullo-y-prejuicio.jpg" alt="Orgullo y Prejuicio"/>
     <div class="cover-ph">
       <div class="ph-title">Orgullo y Prejuicio</div>
       <div class="ph-rule"></div>
@@ -491,8 +482,7 @@
 <!-- ── BOOK 9: Graphic Novel ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/graphic-novel.jpg" alt="Pride and Prejudice Graphic Novel"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/graphic-novel.jpg" alt="Pride and Prejudice Graphic Novel"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -510,8 +500,7 @@
      <!-- ── BOOK 10: Classics Reimagined ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/classics-reimagined.jpg" alt="Classics Reimagined"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/classics-reimagined.jpg" alt="Classics Reimagined"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -529,8 +518,7 @@
        <!-- ── BOOK 11: Orgueil et Préjugés — Gallimard Folio (Montréal) ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/folio-gallimard.jpg" alt="Orgueil et Préjugés Gallimard"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/folio-gallimard.jpg" alt="Orgueil et Préjugés Gallimard"/>
     <div class="cover-ph">
       <div class="ph-title">Orgueil et Préjugés</div>
       <div class="ph-rule"></div>
@@ -548,8 +536,7 @@
 <!-- ── BOOK 12: Franklin Library ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/franklin-library.jpg" alt="Franklin Library Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/franklin-library.jpg" alt="Franklin Library Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -567,8 +554,7 @@
    <!-- ── BOOK 13: Paper Mill Press ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/paper-mill-press.jpg" alt="Paper Mill Press Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/paper-mill-press.jpg" alt="Paper Mill Press Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -586,8 +572,7 @@
         <!-- ── BOOK 14: Barnes & Noble Signature ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/bn-signature.jpg" alt="Barnes and Noble Signature Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/bn-signature.jpg" alt="Barnes and Noble Signature Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -604,8 +589,7 @@
 <!-- ── BOOK 15: Stolz und Vorurteil ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/stolz-und-vorurteil.jpg" alt="Stolz und Vorurteil"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/stolz-und-vorurteil.jpg" alt="Stolz und Vorurteil"/>
     <div class="cover-ph">
       <div class="ph-title">Stolz und Vorurteil</div>
       <div class="ph-rule"></div>
@@ -623,8 +607,7 @@
      <!-- ── BOOK 16: Canterbury Classics ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/canterbury-classics.jpg" alt="Canterbury Classics"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/canterbury-classics.jpg" alt="Canterbury Classics"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -642,8 +625,7 @@
         <!-- ── BOOK 17: Scholastic Classics ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/scholastic-classics.jpg" alt="Scholastic Classics"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/scholastic-classics.jpg" alt="Scholastic Classics"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -660,8 +642,7 @@
         <!-- ── BOOK 18: Chartwell Classics ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/chartwell-classics-2.jpg" alt="Chartwell Classics"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/chartwell-classics-2.jpg" alt="Chartwell Classics"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -678,8 +659,7 @@
         <!-- ── BOOK 19: Dover Illustrated Companion ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/dover-illustrated.jpg" alt="Dover Illustrated Companion"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/dover-illustrated.jpg" alt="Dover Illustrated Companion"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -697,8 +677,7 @@
         <!-- ── BOOK 20: Penguin Drop Caps ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/penguin-drop-caps.jpg" alt="Penguin Drop Caps"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/penguin-drop-caps.jpg" alt="Penguin Drop Caps"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -716,8 +695,7 @@
         <!-- ── BOOK 21: OM Illustrated Classics ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/om-illustrated.jpg" alt="OM Illustrated Classics"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/om-illustrated.jpg" alt="OM Illustrated Classics"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -734,8 +712,7 @@
         <!-- ── BOOK 22: Worth Press Signature Classics ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/worth-press-signature.jpg" alt="Worth Press Signature Classics"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/worth-press-signature.jpg" alt="Worth Press Signature Classics"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -753,8 +730,7 @@
 <!-- ── BOOK 23: Reader's Digest World's Best Reading ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/readers-digest.jpg" alt="Reader's Digest World's Best Reading"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/readers-digest.jpg" alt="Reader's Digest World's Best Reading"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -772,8 +748,7 @@
         <!-- ── BOOK 24: Hodder & Stoughton Flipback ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/hodder-flipback.jpg" alt="Hodder Flipback Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/hodder-flipback.jpg" alt="Hodder Flipback Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -791,8 +766,7 @@
         <!-- ── BOOK 25: Macmillan Collector's Library 250th Anniversary ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/macmillan-collectors-250.jpg" alt="Macmillan Collector's Library 250th Anniversary"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/macmillan-collectors-250.jpg" alt="Macmillan Collector's Library 250th Anniversary"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -810,8 +784,7 @@
         <!-- ── BOOK 26: Wordsworth Heritage Collection ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/wordsworth-heritage.jpg" alt="Wordsworth Heritage Collection"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/wordsworth-heritage.jpg" alt="Wordsworth Heritage Collection"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -829,8 +802,7 @@
         <!-- ── BOOK 27: Macmillan Collector's Library (original) ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/macmillan-collectors.jpg" alt="Macmillan Collector's Library"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/macmillan-collectors.jpg" alt="Macmillan Collector's Library"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -848,8 +820,7 @@
         <!-- ── BOOK 28: Stolthet og fordom (Norwegian) ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/stolthet-og-fordom.jpg" alt="Stolthet og fordom"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/stolthet-og-fordom.jpg" alt="Stolthet og fordom"/>
     <div class="cover-ph">
       <div class="ph-title">Stolthet og fordom</div>
       <div class="ph-rule"></div>
@@ -867,8 +838,7 @@
         <!-- ── BOOK 29: Box Hill Books ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/box-hill.jpg" alt="Box Hill Books"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/box-hill.jpg" alt="Box Hill Books"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -885,8 +855,7 @@
         <!-- ── BOOK 30: Chiltern Cranford Collection Journal ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/chiltern-journal.jpg" alt="Chiltern Cranford Collection Journal"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/chiltern-journal.jpg" alt="Chiltern Cranford Collection Journal"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -904,8 +873,7 @@
         <!-- ── BOOK 31: Orgueil & Préjugés Collector (French) ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/orgueil-prejuges.jpg" alt="Orgueil et Préjugés Collector"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/orgueil-prejuges.jpg" alt="Orgueil et Préjugés Collector"/>
     <div class="cover-ph">
       <div class="ph-title">Orgueil &amp; Préjugés</div>
       <div class="ph-rule"></div>
@@ -923,8 +891,7 @@
         <!-- ── BOOK 32: Graphic Novel Volume I (yumedarling) ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/graphic-novel-manga.jpg" alt="Pride & Prejudice Graphic Novel Vol. I"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/graphic-novel-manga.jpg" alt="Pride & Prejudice Graphic Novel Vol. I"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -941,8 +908,7 @@
         <!-- ── BOOK 33: Nelson Doubleday Best Loved Classics ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/nelson-doubleday.jpg" alt="Nelson Doubleday Best Loved Classics"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/nelson-doubleday.jpg" alt="Nelson Doubleday Best Loved Classics"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -960,8 +926,7 @@
         <!-- ── BOOK 34: Wordsworth Collector's Editions ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/wordsworth-collectors.jpg" alt="Wordsworth Collector's Editions"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/wordsworth-collectors.jpg" alt="Wordsworth Collector's Editions"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -979,8 +944,7 @@
      <!-- ── BOOK 35: Anaconda Verlag English Edition ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/anaconda-english-edition.jpg" alt="Anaconda English Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/anaconda-english-edition.jpg" alt="Anaconda English Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -998,8 +962,7 @@
         <!-- ── BOOK 36: Bantam Books ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/bantam-books.jpg" alt="Bantam Books Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/bantam-books.jpg" alt="Bantam Books Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1016,8 +979,7 @@
         <!-- ── BOOK 37: Tar & Feather Classic ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/tar-and-feather.jpg" alt="Tar &amp; Feather Classic"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/tar-and-feather.jpg" alt="Tar &amp; Feather Classic"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1035,8 +997,7 @@
         <!-- ── BOOK 38: Dover Thrift Editions ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/dover-thrift.jpg" alt="Dover Thrift Editions"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/dover-thrift.jpg" alt="Dover Thrift Editions"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1053,8 +1014,7 @@
         <!-- ── BOOK 39: Collins Classics ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/collins-classics.jpg" alt="Collins Classics"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/collins-classics.jpg" alt="Collins Classics"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1071,8 +1031,7 @@
         <!-- ── BOOK 40: Japanese Edition ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/japanese-edition.jpg" alt="Japanese Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/japanese-edition.jpg" alt="Japanese Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1088,8 +1047,7 @@
         <!-- ── BOOK 41: Canterbury Crafted Classics Keepsake ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/canterbury-keepsake.jpg" alt="Canterbury Crafted Classics Keepsake"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/canterbury-keepsake.jpg" alt="Canterbury Crafted Classics Keepsake"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1107,8 +1065,7 @@
         <!-- ── BOOK 42: Classics Unfolded ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/classics-unfolded.jpg" alt="Classics Unfolded"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/classics-unfolded.jpg" alt="Classics Unfolded"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1126,8 +1083,7 @@
         <!-- ── BOOK 43: Hamish Hamilton Novel Library ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/hamish-hamilton.jpg" alt="Hamish Hamilton Novel Library"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/hamish-hamilton.jpg" alt="Hamish Hamilton Novel Library"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1145,8 +1101,7 @@
      <!-- ── BOOK 44: The Annotated Pride & Prejudice ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/annotated-shapard.jpg" alt="The Annotated Pride and Prejudice"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/annotated-shapard.jpg" alt="The Annotated Pride and Prejudice"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1164,8 +1119,7 @@
         <!-- ── BOOK 45: Penguin Select Classics ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/penguin-select-classics.jpg" alt="Penguin Select Classics"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/penguin-select-classics.jpg" alt="Penguin Select Classics"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1183,8 +1137,7 @@
         <!-- ── BOOK 46: Floral Edition ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/floral-edition.jpg" alt="Floral Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/floral-edition.jpg" alt="Floral Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1201,8 +1154,7 @@
         <!-- ── BOOK 47: Alma Classics Evergreens ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/alma-classics-evergreens.jpg" alt="Alma Classics Evergreens"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/alma-classics-evergreens.jpg" alt="Alma Classics Evergreens"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1220,8 +1172,7 @@
         <!-- ── BOOK 48: Arcturus Decorative Classics Sprayed Edge ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/arcturus-decorative.jpg" alt="Arcturus Decorative Classics Sprayed Edge"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/arcturus-decorative.jpg" alt="Arcturus Decorative Classics Sprayed Edge"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1239,8 +1190,7 @@
         <!-- ── BOOK 49: Riverside Editions ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/riverside-editions.jpg" alt="Riverside Editions"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/riverside-editions.jpg" alt="Riverside Editions"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1258,8 +1208,7 @@
         <!-- ── BOOK 50: Dover Publications (ISBN 9780486453941) ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/dover-second.jpg" alt="Dover Publications Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/dover-second.jpg" alt="Dover Publications Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1276,8 +1225,7 @@
         <!-- ── BOOK 51: DK Publishing ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/dk-publishing.jpg" alt="DK Publishing Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/dk-publishing.jpg" alt="DK Publishing Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1294,8 +1242,7 @@
         <!-- ── BOOK 52: Barnes & Noble Classics ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/bn-classics.jpg" alt="Barnes &amp; Noble Classics"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/bn-classics.jpg" alt="Barnes &amp; Noble Classics"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1313,8 +1260,7 @@
        <!-- ── BOOK 53: Italian Edition ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/italian-edition.jpg" alt="Orgoglio e pregiudizio"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/italian-edition.jpg" alt="Orgoglio e pregiudizio"/>
     <div class="cover-ph">
       <div class="ph-title">Orgoglio e Pregiudizio</div>
       <div class="ph-rule"></div>
@@ -1332,8 +1278,7 @@
         <!-- ── BOOK 54: Sweetwater Press / Thomas Nelson ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/sweetwater-press.jpg" alt="Sweetwater Press Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/sweetwater-press.jpg" alt="Sweetwater Press Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1351,8 +1296,7 @@
         <!-- ── BOOK 55: Barnes & Noble Classics 2003 ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/bn-classics-2003.jpg" alt="Barnes &amp; Noble Classics 2003"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/bn-classics-2003.jpg" alt="Barnes &amp; Noble Classics 2003"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1370,8 +1314,7 @@
         <!-- ── BOOK 56: Bantam Classics (Quindlen intro) ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/bantam-classics-quindlen.jpg" alt="Bantam Classics"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/bantam-classics-quindlen.jpg" alt="Bantam Classics"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1389,8 +1332,7 @@
         <!-- ── BOOK 57: Penguin Classics Deluxe Edition 2025 ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/penguin-classics-deluxe-2025.jpg" alt="Penguin Classics Deluxe Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/penguin-classics-deluxe-2025.jpg" alt="Penguin Classics Deluxe Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1408,8 +1350,7 @@
         <!-- ── BOOK 58: Vintage Classics Austen Series (ebook) ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/vintage-classics-austen-series.jpg" alt="Vintage Classics Austen Series"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/vintage-classics-austen-series.jpg" alt="Vintage Classics Austen Series"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1427,8 +1368,7 @@
         <!-- ── BOOK 59: Vintage Classics 2007 ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/vintage-classics-2007.jpg" alt="Vintage Classics 2007"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/vintage-classics-2007.jpg" alt="Vintage Classics 2007"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1446,8 +1386,7 @@
         <!-- ── BOOK 60: Cambridge Edition ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/cambridge-edition.jpg" alt="Cambridge Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/cambridge-edition.jpg" alt="Cambridge Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1465,8 +1404,7 @@
         <!-- ── BOOK 61: LitJoy Paperback Classic ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/litjoy-paperback.jpg" alt="LitJoy Paperback Classic"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/litjoy-paperback.jpg" alt="LitJoy Paperback Classic"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1483,8 +1421,7 @@
         <!-- ── BOOK 62: Penguin English Library ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/penguin-english-library.jpg" alt="Penguin English Library"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/penguin-english-library.jpg" alt="Penguin English Library"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1501,8 +1438,7 @@
         <!-- ── BOOK 63: Page Publications ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/page-publications.jpg" alt="Page Publications"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/page-publications.jpg" alt="Page Publications"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1519,8 +1455,7 @@
         <!-- ── BOOK 64: Avon/HarperCollins Edition ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/avon-harpercollins.jpg" alt="Avon HarperCollins Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/avon-harpercollins.jpg" alt="Avon HarperCollins Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1538,8 +1473,7 @@
       <!-- ── BOOK 65: LitJoy Classic Edition ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/litjoy-classic.jpg" alt="LitJoy Classic Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/litjoy-classic.jpg" alt="LitJoy Classic Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1556,8 +1490,7 @@
         <!-- ── BOOK 66: Bookishly Personalised Edition ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/bookishly-personalised.jpg" alt="Bookishly Personalised Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/bookishly-personalised.jpg" alt="Bookishly Personalised Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1574,8 +1507,7 @@
         <!-- ── BOOK 67: Collins Classics ebook ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/collins-classics-ebook.jpg" alt="Collins Classics ebook"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/collins-classics-ebook.jpg" alt="Collins Classics ebook"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1592,8 +1524,7 @@
         <!-- ── BOOK 68: Oxford World's Classics ebook ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/oxford-worlds-classics-ebook.jpg" alt="Oxford World's Classics ebook"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/oxford-worlds-classics-ebook.jpg" alt="Oxford World's Classics ebook"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1611,8 +1542,7 @@
         <!-- ── BOOK 69: Penguin BBC TV Tie-in 1995 ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/penguin-bbc-tie-in.jpg" alt="Penguin BBC TV Tie-in"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/penguin-bbc-tie-in.jpg" alt="Penguin BBC TV Tie-in"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1630,8 +1560,7 @@
         <!-- ── BOOK 70: Worth Publishers 2007 ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/worth-publishers-2007.jpg" alt="Worth Publishers 2007"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/worth-publishers-2007.jpg" alt="Worth Publishers 2007"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1649,8 +1578,7 @@
         <!-- ── BOOK 71: Penguin / Mr. Boddington's Anthropologie Exclusive ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/penguin-boddingtons.jpg" alt="Penguin Mr. Boddington's Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/penguin-boddingtons.jpg" alt="Penguin Mr. Boddington's Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1668,8 +1596,7 @@
         <!-- ── BOOK 72: Wordsworth Classics ebook ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/wordsworth-classics-ebook.jpg" alt="Wordsworth Classics ebook"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/wordsworth-classics-ebook.jpg" alt="Wordsworth Classics ebook"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1687,8 +1614,7 @@
         <!-- ── BOOK 73: Oxford Children's Classics ebook ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/oxford-childrens-classics.jpg" alt="Oxford Children's Classics ebook"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/oxford-childrens-classics.jpg" alt="Oxford Children's Classics ebook"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1705,8 +1631,7 @@
         <!-- ── BOOK 74: HarperCollins Jane Austen Collection ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/harpercollins-armstrong.jpg" alt="HarperCollins Jane Austen Collection"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/harpercollins-armstrong.jpg" alt="HarperCollins Jane Austen Collection"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1724,8 +1649,7 @@
         <!-- ── BOOK 75: Marjolein Bastin Classics Series ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/marjolein-bastin.jpg" alt="Marjolein Bastin Classics Series"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/marjolein-bastin.jpg" alt="Marjolein Bastin Classics Series"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1743,8 +1667,7 @@
         <!-- ── BOOK 76: Orgueil et Préjugés — Gallimard Folio (Belgium) ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/folio-gallimard-belgium.jpg" alt="Orgueil et Préjugés Gallimard Belgium"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/folio-gallimard-belgium.jpg" alt="Orgueil et Préjugés Gallimard Belgium"/>
     <div class="cover-ph">
       <div class="ph-title">Orgueil et Préjugés</div>
       <div class="ph-rule"></div>
@@ -1762,8 +1685,7 @@
 <!-- ── BOOK 77: Trots en Vooroordeel (Dutch) ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/trots-en-vooroordeel.jpg" alt="Trots en Vooroordeel"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/trots-en-vooroordeel.jpg" alt="Trots en Vooroordeel"/>
     <div class="cover-ph">
       <div class="ph-title">Trots en Vooroordeel</div>
       <div class="ph-rule"></div>
@@ -1779,8 +1701,7 @@
 <!-- ── BOOK 78: Broadview Literary Texts ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/broadview-literary.jpg" alt="Broadview Literary Texts"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/broadview-literary.jpg" alt="Broadview Literary Texts"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1798,8 +1719,7 @@
 <!-- ── BOOK 79: Oxford World's Classics 2008 ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/oxford-worlds-classics-2008.jpg" alt="Oxford World's Classics 2008"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/oxford-worlds-classics-2008.jpg" alt="Oxford World's Classics 2008"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1817,8 +1737,7 @@
 <!-- ── BOOK 80: Literary Guild 1945 ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/literary-guild-1945.jpg" alt="Literary Guild 1945"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/literary-guild-1945.jpg" alt="Literary Guild 1945"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1836,8 +1755,7 @@
 <!-- ── BOOK 81: Mini 3-Part Edition (Etsy) ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/etsy-mini-3part.jpg" alt="Mini 3-Part Book"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/etsy-mini-3part.jpg" alt="Mini 3-Part Book"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1853,8 +1771,7 @@
 <!-- ── BOOK 82: Micromini Edition (Etsy) ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/etsy-micromini.jpg" alt="Micromini Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/etsy-micromini.jpg" alt="Micromini Edition"/>
     <div class="cover-ph">
       <div class="ph-title">P &amp; P</div>
       <div class="ph-rule"></div>
@@ -1870,8 +1787,7 @@
         <!-- ── BOOK 83: Fall River Press Illustrated Edition ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/fall-river-illustrated.jpg" alt="Fall River Press Illustrated Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/fall-river-illustrated.jpg" alt="Fall River Press Illustrated Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1889,8 +1805,7 @@
 <!-- ── BOOK 84: Arcturus Publishing Edition ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/arcturus-2016.jpg" alt="Arcturus Publishing Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/arcturus-2016.jpg" alt="Arcturus Publishing Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1907,8 +1822,7 @@
 <!-- ── BOOK 85: Classic Lines Edition (Union Square & Co.) ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/classic-lines.jpg" alt="Classic Lines Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/classic-lines.jpg" alt="Classic Lines Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1926,8 +1840,7 @@
 <!-- ── BOOK 86: Cloth-Bound Block-Print Edition ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/yellow-blue-cloth.jpg" alt="Cloth-Bound Block-Print Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/yellow-blue-cloth.jpg" alt="Cloth-Bound Block-Print Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1943,8 +1856,7 @@
 <!-- ── BOOK 87: Postage Envelope Edition ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/postage-envelope.jpg" alt="Postage Envelope Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/postage-envelope.jpg" alt="Postage Envelope Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1960,8 +1872,7 @@
 <!-- ── BOOK 88: Thai Edition (สาวทรงเสน่ห์) ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/thai-edition.jpg" alt="Thai Edition (สาวทรงเสน่ห์)"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/thai-edition.jpg" alt="Thai Edition (สาวทรงเสน่ห์)"/>
     <div class="cover-ph">
       <div class="ph-title">สาวทรงเสน่ห์</div>
       <div class="ph-rule"></div>
@@ -1977,8 +1888,7 @@
 <!-- ── BOOK 89: Iridescent Floral Hardcover ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/iridescent-floral.jpg" alt="Iridescent Floral Hardcover"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/iridescent-floral.jpg" alt="Iridescent Floral Hardcover"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -1994,8 +1904,7 @@
 <!-- ── BOOK 90: Cuppa Classics ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/cuppa-classics.jpg" alt="Cuppa Classics"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/cuppa-classics.jpg" alt="Cuppa Classics"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -2012,8 +1921,7 @@
 <!-- ── BOOK 91: Page Classics ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/page-classics-red.jpg" alt="Page Classics"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/page-classics-red.jpg" alt="Page Classics"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -2030,8 +1938,7 @@
 <!-- ── BOOK 92: Pink Cameo Edition ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/pink-cameo.jpg" alt="Pink Cameo Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/pink-cameo.jpg" alt="Pink Cameo Edition"/>
     <div class="cover-ph">
       <div class="ph-title">Pride &amp; Prejudice</div>
       <div class="ph-rule"></div>
@@ -2047,8 +1954,7 @@
 <!-- ── BOOK 93: Tamil Edition ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/tamil-edition.jpg" alt="Tamil Edition"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/tamil-edition.jpg" alt="Tamil Edition"/>
     <div class="cover-ph">
       <div class="ph-title">பிரைட் அண்ட் பிரஜுடிஸ்</div>
       <div class="ph-rule"></div>
@@ -2065,8 +1971,7 @@
 <!-- ── BOOK 94: Orgullo y Prejuicio ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/alianza-orgullo-y-prejuicio.jpg" alt="Orgullo y Prejuicio"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/alianza-orgullo-y-prejuicio.jpg" alt="Orgullo y Prejuicio"/>
     <div class="cover-ph">
       <div class="ph-title">Orgullo y Prejuicio</div>
       <div class="ph-rule"></div>
@@ -2083,8 +1988,7 @@
 <!-- ── BOOK 95: Orgullo y Prejuicio ── -->
 <div class="book">
   <div class="cover-wrap">
-    <img src="covers/gandhi-orgullo-y-prejuicio.jpg" alt="Orgullo y Prejuicio"
-         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+    <img src="covers/gandhi-orgullo-y-prejuicio.jpg" alt="Orgullo y Prejuicio"/>
     <div class="cover-ph">
       <div class="ph-title">Orgullo y Prejuicio</div>
       <div class="ph-rule"></div>
@@ -2124,8 +2028,7 @@
         <!-- ── FAVOURITE 1 ── -->
         <div class="fave-item">
           <div class="fave-cover">
-            <img src="covers/fave-2026-1.jpg" alt="BOOK TITLE"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <img src="covers/fave-2026-1.jpg" alt="BOOK TITLE"/>
             <div class="cover-ph">
               <div class="ph-title">BOOK TITLE</div>
             </div>
@@ -2141,8 +2044,7 @@
         <!-- ── FAVOURITE 2 ── -->
         <div class="fave-item">
           <div class="fave-cover">
-            <img src="covers/fave-2026-2.jpg" alt="BOOK TITLE"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <img src="covers/fave-2026-2.jpg" alt="BOOK TITLE"/>
             <div class="cover-ph">
               <div class="ph-title">BOOK TITLE</div>
             </div>
@@ -2166,21 +2068,8 @@
     <span>© 2025 Madhu Rangesa</span>
   </footer>
 
-  <script>
-    function showTab(name, btn) {
-      document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      document.getElementById('tab-' + name).classList.add('active');
-      btn.classList.add('active');
-    }
-    function switchToFaves() {
-      document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      document.getElementById('tab-faves').classList.add('active');
-      document.querySelectorAll('.tab-btn')[1].classList.add('active');
-    }
-  </script>
 
-  <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+  <script defer src="site.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

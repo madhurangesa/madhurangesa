@@ -245,11 +245,11 @@
 
         <div class="hero-links">
           <!-- CV button — links to assets/cv.pdf -->
-          <a class="btn btn-primary" href="assets/cv.pdf" target="_blank">
+          <a class="btn btn-primary" href="assets/cv.pdf" target="_blank" rel="noopener noreferrer">
             ↓ Curriculum Vitae
           </a>
           <!-- ✏️ EDIT: Replace with your LinkedIn URL -->
-          <a class="btn btn-outline" href="https://www.linkedin.com/in/madhurangesa" target="_blank">
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/madhurangesa" target="_blank" rel="noopener noreferrer">
             LinkedIn
           </a>
           <!-- ✏️ EDIT: Replace with your email -->
@@ -264,7 +264,7 @@
         <img
           src="assets/photo.jpg"
           alt="Madhu Rangesa"
-          onerror="this.style.display='none'; document.getElementById('photo-placeholder').style.display='flex';"
+          data-fallback="photo-placeholder"
         />
         <div class="photo-placeholder" id="photo-placeholder" style="display:none;">
           <span class="icon">🖼</span>
@@ -306,6 +306,7 @@
     <span>© 2025 Madhu Rangesa</span>
   </footer>
 
-  <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+  <script defer src="site.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
