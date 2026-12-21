@@ -35,11 +35,26 @@
     panel.classList.add('active');
   }
 
+  // Video: nothing is loaded from YouTube until the visitor presses play.
+  function loadVideo(button) {
+    var frame = document.createElement('iframe');
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(button.getAttribute('data-video')) + '?autoplay=1&rel=0';
+    frame.title = button.getAttribute('data-video-title') || 'Video';
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    button.parentNode.replaceChild(frame, button);
+  }
+
   function init() {
     document.querySelectorAll('.cover-wrap img, .featured-cover img, .fave-cover img, img[data-fallback]').forEach(watchImage);
 
     document.querySelectorAll('.tab-btn[data-tab]').forEach(function (btn) {
       btn.addEventListener('click', function () { showTab(btn.getAttribute('data-tab')); });
+    });
+
+    document.querySelectorAll('button[data-video]').forEach(function (button) {
+      button.addEventListener('click', function () { loadVideo(button); });
     });
 
     document.querySelectorAll('[data-tab-link]').forEach(function (link) {

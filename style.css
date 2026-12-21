@@ -250,3 +250,10 @@ strong { font-weight: 500; }
   .nav-links { gap: 1.2rem; }
   footer { flex-direction: column; gap: 0.5rem; text-align: center; }
 }
+
+@media (max-width: 480px) {
+  nav { padding: 0 0.9rem; }
+  .nav-logo { font-size: 0.82rem; }
+  .nav-links { gap: 0.75rem; }
+  .nav-links a { font-size: 0.62rem; letter-spacing: 0.08em; }
+}
